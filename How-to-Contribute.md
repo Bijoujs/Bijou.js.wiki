@@ -16,6 +16,13 @@
 - Make sure each example is runnable, documented and easy to understand.
 
 ## Adding new functions
+- Make sure that it's in the correct category, you can find categories in folding regions:
+
+![image](https://user-images.githubusercontent.com/61319150/109174891-e351b480-774a-11eb-8418-343dc1260345.png)
+
+Unfold the one you are going to add and place it in there:
+
+![image](https://user-images.githubusercontent.com/61319150/109175063-0bd9ae80-774b-11eb-9251-fd1a7208077a.png)
 - Use the following template:
 ```js
 
