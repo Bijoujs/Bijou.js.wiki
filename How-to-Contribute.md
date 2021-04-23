@@ -29,3 +29,10 @@
 * //Another example if you're feeling good
 * @returns {String} Whatever the function returns
 */
+export let fileName = (stringParameter = req("string", "one word describing what it is")) => {
+  //Do stuff
+  //If it doesn't work in Node.js add this:
+  node();//ONLY IF IT WON'T WORK IN NODE.JS
+  return "something"
+}
+```
